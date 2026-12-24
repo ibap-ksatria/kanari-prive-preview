@@ -17,8 +17,8 @@ luxury weddings, private parties and corporate events in Bali and beyond.
 
 - **Ivory Atelier with a cinematic twist** — ivory/cream base, ink type, brand rose accent (taken from the logo), deep plum interlude and footer.
 - Type: Cormorant Garamond (display serif with italic accents) + Jost (sans, letter-spaced uppercase labels).
-- Sections: Hero → Philosophy → Signature Experiences → Selected Celebrations (filterable gallery + lightbox) → After Dark interlude → The Kanari Standard → Destinations → The Atelier → Private Consultation → Footer.
-- Copy and positioning adapted from the earlier Stitch concept ("Kanari Atelier"), reframed around the three real service lines: Luxury Weddings, Private Parties, Corporate Events.
+- Sections: Hero → Philosophy → Signature Experiences → Pre-Wedding Films → Signature Packages → Selected Celebrations (filterable gallery + lightbox) → After Dark interlude → The Kanari Standard → Destinations → The Atelier → Private Consultation → Footer.
+- Copy and positioning adapted from the earlier Stitch concept ("Kanari Atelier"), reframed around the real service lines: Luxury Weddings, Private Parties, Corporate Events, and Pre-Wedding Films / "kind of movie" output.
 
 ## Placeholders to replace before going live
 
@@ -32,6 +32,8 @@ Search `index.html` for `PLACEHOLDER` and `placeholder`:
 | Founder name & bio | `[Founder Name]` + one-line bio | The Atelier section |
 | Founder portrait | "KP / Founder portrait to be added" gradient panel | The Atelier section |
 | Testimonial | one placeholder quote, attributed "Private clients · Bali (placeholder testimonial)" | The Atelier section |
+| Packages | three working-proposal tiers: The Intimate / The Signature / The Grand — names, guest limits, inclusions and "Investment on request" pricing need your final package details | Packages section (`PLACEHOLDER` comment in HTML) |
+| Pre-Wedding Film | copy and inclusions are proposals; the film image is a still placeholder — add real showreel/video when available | Pre-Wedding Films section |
 | Privacy Policy / Terms links | `#` | footer |
 | Social meta image / canonical | relative `og:image`, no canonical | `<head>` |
 
