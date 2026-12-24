@@ -168,7 +168,8 @@ ul {
 }
 
 .eyebrow--light {
-  color: var(--rose-soft);
+  color: #ff8090;
+  font-weight: 600;
 }
 
 /* ---------- Buttons ---------- */
@@ -550,10 +551,10 @@ ul {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(18, 10, 13, 0.3) 0%,
-    rgba(18, 10, 13, 0.08) 32%,
-    rgba(18, 10, 13, 0.5) 64%,
-    rgba(18, 10, 13, 0.92) 100%
+    rgba(18, 10, 13, 0.42) 0%,
+    rgba(18, 10, 13, 0.22) 30%,
+    rgba(18, 10, 13, 0.58) 62%,
+    rgba(18, 10, 13, 0.93) 100%
   );
 }
 
@@ -576,9 +577,11 @@ ul {
 }
 
 .hero .eyebrow {
-  color: var(--rose-soft);
+  color: #ff8b99;
   font-size: 0.56rem;
+  font-weight: 600;
   letter-spacing: 0.15em;
+  text-shadow: 0 1px 12px rgba(15, 8, 10, 0.5);
 }
 
 .hero h1 {
@@ -590,8 +593,9 @@ ul {
 }
 
 .hero h1 em {
-  color: #f6a3b5;
-  font-weight: 600;
+  color: #ff5a70;
+  font-weight: 700;
+  text-shadow: 0 1px 24px rgba(15, 8, 10, 0.4);
 }
 
 .hero__lede {
@@ -1198,8 +1202,9 @@ ul {
 
 .interlude__tag {
   margin: 2rem 0 0;
-  color: var(--rose-soft);
+  color: #ff8090;
   font-size: 0.58rem;
+  font-weight: 500;
   letter-spacing: 0.17em;
   text-transform: uppercase;
 }
@@ -1762,8 +1767,9 @@ ul {
 }
 
 .lightbox__counter {
-  color: var(--rose-soft);
+  color: #ff8090;
   font-size: 0.62rem;
+  font-weight: 500;
   letter-spacing: 0.2em;
 }
 
@@ -2064,7 +2070,9 @@ ul {
   .hero .eyebrow {
     color: var(--rose-deep);
     font-size: 0.66rem;
+    font-weight: 500;
     letter-spacing: 0.26em;
+    text-shadow: none;
   }
 
   .hero h1 {
@@ -2074,6 +2082,8 @@ ul {
 
   .hero h1 em {
     color: var(--rose-bold);
+    font-weight: 600;
+    text-shadow: none;
   }
 
   .hero__lede {
